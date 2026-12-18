@@ -32,11 +32,10 @@ Run these commands from the repository root, with Python and the `venv` module a
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install spacy vaderSentiment
-python -m spacy download en_core_web_sm
+python -m pip install -r requirements.txt
 ```
 
-The model download requires internet access. The repository does not pin dependency or model versions, so new installations may produce different NLP counts from the supplied vectors.
+The installation requires internet access. `requirements.txt` pins the versions used for the verified example below. The versions used to create the supplied vectors are not known, so NLP counts may still differ from them.
 
 ### 2. Extract and export the vectors
 
