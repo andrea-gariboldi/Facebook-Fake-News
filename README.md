@@ -54,4 +54,6 @@ The `dataset` folder contains the datasets used in the project. You can download
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE). Feel free to use and modify the code as needed.
+The code is licensed under the [MIT License](LICENSE). Feel free to use and modify the code as needed.
+
+The dataset is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](dataset/LICENSE). See the [dataset documentation](dataset/README.md#license) for what this covers.
