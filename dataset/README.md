@@ -2,7 +2,7 @@
 This is a dataset composed of 4934 posts taken from **Facebook**. *Facebook Scraper* (https://pypi.org/project/facebook-scraper/) was used to retrieve the **data**.
 It is divided into **two files** to make it easier to divide between news taken from **reliable** and **unreliable** pages.
 ## Data Source
-This is the list of Facebook pages where the **posts** are taken.
+This is the list of Facebook pages where the **posts** are taken: 2,940 posts from reliable pages and 1,994 from unreliable pages. The posts were published between 8 December 2021 and 11 June 2023 (48 posts have no timestamp).
 ### Reliable Pages
 - **FactCheck.org** (https://www.facebook.com/factcheck.org) 
 - **PolitiFact** (https://www.facebook.com/politifact) 
@@ -15,6 +15,7 @@ This is the list of Facebook pages where the **posts** are taken.
 - **USA Today** (https://www.facebook.com/usatoday) 
 - **BBC News** (https://www.facebook.com/bbcnews)
 - **The Independent** (https://www.facebook.com/TheIndependentOnline)
+- **The Telegraph** (https://www.facebook.com/TELEGRAPH.CO.UK)
 - **Metro** (https://www.facebook.com/MetroUK)
 
 ### Unreliable Pages
@@ -37,6 +38,9 @@ The datasets are available in multiple formats:
 - **JSON** &#8594; 2 files: real news and fake news
 - **CSV** &#8594; 8 files: feature sets obtained from the feature engineering process
 - **ARFF** &#8594; 8 files: feature sets obtained from the feature engineering process, ready to be used in [Weka](https://www.cs.waikato.ac.nz/ml/weka/) software.
+
+The CSV and ARFF files contain 4,927 rows rather than 4,934: the 7 posts with no `text` (all from unreliable pages) could not be vectorized and were skipped.
+
 Each post, in the JSON files, will be like: 
 
 ```
@@ -123,3 +127,8 @@ For each post the main characteristics are :
 - **reaction**: JSON object containing the values of each reaction;
 - **shares**: number of post shares;
 - **comments**: number of post comments;
+
+## License
+The dataset is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). If you use it, please cite the associated paper.
+
+This license covers the collection and the derived feature vectors (CSV and ARFF files). The post text, images and links in the JSON files remain the property of the original publishers and are shared for research purposes.
